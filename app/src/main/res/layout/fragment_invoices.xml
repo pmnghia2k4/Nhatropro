@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:clipToPadding="false"
+    android:padding="16dp"
+    android:paddingBottom="80dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- CÀI ĐẶT ĐƠN GIÁ (Giữ nguyên) -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Đơn giá hiện tại" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24dp" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:padding="16dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giá điện" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3.500đ" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Giá nước" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25.000đ" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Phí dịch vụ" android:textColor="@color/text_secondary" android:textSize="12sp"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="150.000đ" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- NHẬP SỐ TIÊU THỤ -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nhập số tiêu thụ &amp; Tạo hóa đơn" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24dp" app:cardBackgroundColor="@color/bg_card" app:cardCornerRadius="12dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+                <!-- Chọn phòng -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Chọn phòng" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginBottom="4dp"/>
+                <Spinner
+                    android:id="@+id/spinnerRoomSelect"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@drawable/bg_edittext"
+                    android:popupBackground="@color/bg_card"
+                    android:theme="@style/ThemeOverlay.AppCompat.Dark"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Dòng Nhập Điện (Đã đổi) -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Số điện tiêu thụ (kWh)" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/edtElecUsed" android:layout_width="match_parent" android:layout_height="45dp" android:background="@drawable/bg_edittext" android:paddingHorizontal="12dp" android:textColor="@color/text_primary" android:inputType="number" android:hint="Ví dụ: 50" android:layout_marginBottom="12dp"/>
+
+                <!-- Dòng Nhập Nước (Đã đổi) -->
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Số nước tiêu thụ (m³)" android:textColor="@color/text_secondary" android:textSize="12sp" android:layout_marginBottom="4dp"/>
+                <EditText android:id="@+id/edtWaterUsed" android:layout_width="match_parent" android:layout_height="45dp" android:background="@drawable/bg_edittext" android:paddingHorizontal="12dp" android:textColor="@color/text_primary" android:inputType="number" android:hint="Ví dụ: 5" android:layout_marginBottom="16dp"/>
+
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/divider_color" android:layout_marginBottom="16dp"/>
+
+                <!-- Kết quả (Giữ nguyên) -->
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:id="@+id/tvElecLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tiền điện (0 kWh)" android:textColor="@color/text_secondary" android:textSize="14sp"/>
+                    <TextView android:id="@+id/tvElecCost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="0đ" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                </RelativeLayout>
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp">
+                    <TextView android:id="@+id/tvWaterLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tiền nước (0 m³)" android:textColor="@color/text_secondary" android:textSize="14sp"/>
+                    <TextView android:id="@+id/tvWaterCost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="0đ" android:textColor="@color/text_primary" android:textSize="14sp" android:textStyle="bold"/>
+                </RelativeLayout>
+
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tổng cộng (Gồm Tiền phòng + Phí DV)" android:textColor="@color/status_green" android:textSize="14sp" android:textStyle="bold"/>
+                    <TextView android:id="@+id/tvGrandTotal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" android:text="3.650.000đ" android:textColor="@color/status_green" android:textSize="16sp" android:textStyle="bold"/>
+                </RelativeLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnCreateInvoice"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:text="Tạo hóa đơn"
+                    android:textColor="@color/text_primary"
+                    app:strokeColor="@color/text_secondary"
+                    app:cornerRadius="8dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- DANH SÁCH HÓA ĐƠN BÊN DƯỚI -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Danh sách hóa đơn (Tháng 5/2026)" android:textColor="@color/text_primary" android:textSize="16sp" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewInvoices"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false" />
+
+    </LinearLayout>
+</ScrollView>

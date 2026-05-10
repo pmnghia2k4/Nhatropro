@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Nền màu xanh lá trong suốt (lấy từ file colors.xml) -->
+    <solid android:color="@color/status_green_bg"/>
+    <!-- Bo góc tròn 16dp -->
+    <corners android:radius="16dp"/>
+</shape>

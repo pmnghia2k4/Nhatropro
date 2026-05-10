@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Nhóm 1: TỔNG QUAN -->
+    <item android:title="TỔNG QUAN">
+        <menu>
+            <item
+                android:id="@+id/nav_overview"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Tổng quan" />
+
+            <item
+                android:id="@+id/nav_rooms"
+                android:icon="@android:drawable/ic_dialog_map"
+                android:title="Phòng" />
+
+            <item
+                android:id="@+id/nav_guests"
+                android:icon="@android:drawable/ic_menu_myplaces"
+                android:title="Khách thuê" />
+
+            <item
+                android:id="@+id/nav_contracts"
+                android:icon="@android:drawable/ic_menu_agenda"
+                android:title="Hợp đồng" />
+        </menu>
+    </item>
+
+    <!-- Nhóm 2: TÀI CHÍNH -->
+    <item android:title="TÀI CHÍNH">
+        <menu>
+            <!-- Tôi đã gán sẵn ID ở đây để lát làm trang Hóa đơn sẽ tự nhận -->
+            <item
+                android:id="@+id/nav_invoices"
+                android:icon="@android:drawable/ic_menu_recent_history"
+                android:title="Hóa đơn điện nước" />
+
+            <item
+                android:id="@+id/nav_revenue"
+                android:icon="@android:drawable/ic_menu_sort_alphabetically"
+                android:title="Doanh thu" />
+        </menu>
+    </item>
+
+</menu>

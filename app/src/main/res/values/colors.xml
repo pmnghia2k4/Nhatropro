@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+    <color name="bg_dark">#1E1E1E</color>
+    <color name="bg_card">#2C2C2C</color>
+    <color name="sidebar_bg">#1A1A1A</color>
+    <color name="sidebar_item_selected">#333333</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="sidebar_icon">#AAAAAA</color>
+    <color name="divider_color">#404040</color>
+
+    <color name="status_green">#00E676</color>
+    <color name="status_green_bg">#1A00E676</color>
+    <color name="status_red">#FF5252</color>
+    <color name="status_red_bg">#1AFF5252</color>
+    <color name="status_orange">#FFB74D</color>
+    <color name="status_orange_bg">#1AFFB74D</color>
+    <color name="status_gray">#757575</color>
+    <color name="status_gray_bg">#1A757575</color>
+    <color name="status_blue">#4FC3F7</color>
+    <color name="status_blue_bg">#1A4FC3F7</color>
+</resources>

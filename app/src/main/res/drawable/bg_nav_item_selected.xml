@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- TRẠNG THÁI 1: Khi Menu được chọn (Click vào) -->
+    <item android:state_checked="true">
+        <shape>
+            <!-- Màu xám đậm -->
+            <solid android:color="@color/sidebar_item_selected" />
+            <!-- Bo góc nhẹ (8dp) giống thiết kế web của bạn -->
+            <corners android:radius="8dp" />
+        </shape>
+    </item>
+
+    <!-- TRẠNG THÁI 2: Mặc định (Không chọn) -->
+    <!-- Bắt buộc dùng android:drawable để hệ thống vẽ nền trong suốt -->
+    <item android:drawable="@color/transparent" />
+
+</selector>
